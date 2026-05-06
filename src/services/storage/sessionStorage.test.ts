@@ -9,8 +9,8 @@ import {
 
 const user: PublicUser = {
   id: '1',
-  email: 'nath@dio.bank',
-  name: 'Nathaly Souza',
+  email: 'lucas@dio.bank',
+  name: 'Lucas Souza',
   balance: 2000,
 }
 
@@ -23,7 +23,7 @@ describe('sessionStorage helpers', () => {
     persistLoggedInUser(user)
     let snap = loadSession()
     expect(snap?.login).toBe(true)
-    expect(snap?.user?.email).toBe('nath@dio.bank')
+    expect(snap?.user?.email).toBe('lucas@dio.bank')
 
     clearLoginSession()
     snap = loadSession()
@@ -35,6 +35,6 @@ describe('sessionStorage helpers', () => {
     patchSession({ login: false, user: null })
     patchSession({ login: true, user })
     const snap = loadSession()
-    expect(snap?.user?.name).toBe('Nathaly Souza')
+    expect(snap?.user?.name).toBe('Lucas Souza')
   })
 })

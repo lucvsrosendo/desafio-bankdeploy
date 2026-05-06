@@ -1,73 +1,68 @@
-# React + TypeScript + Vite
+# Dio Bank
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação front-end de banco digital desenvolvida com React, TypeScript e Vite, com autenticação simples e área de conta.
 
-Currently, two official plugins are available:
+[![Deploy](https://img.shields.io/badge/Deploy-Netlify-00C7B7?logo=netlify&logoColor=white)](https://bankdeploy.netlify.app/)
+[![React](https://img.shields.io/badge/React-19-20232A?logo=react)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Deploy
 
-## React Compiler
+Acesse a aplicação em produção:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [https://bankdeploy.netlify.app/](https://bankdeploy.netlify.app/)
 
-## Expanding the ESLint configuration
+## Acesso demo
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Use as credenciais abaixo para entrar na aplicação:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **E-mail:** `lucas@dio.bank`
+- **Senha:** `123456`
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Funcionalidades
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Login com validação de credenciais
+- Persistência de sessão no navegador
+- Visualização da conta e informações do usuário
+- Rotas protegidas para páginas autenticadas
+
+## Tecnologias
+
+- React
+- TypeScript
+- Vite
+- React Router
+- Chakra UI
+- Vitest
+
+## Como rodar localmente
+
+### Pré-requisitos
+
+- Node.js instalado
+- npm instalado
+
+### Passos
+
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Depois, abra:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- [http://localhost:5173](http://localhost:5173)
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Scripts disponíveis
+
+- `npm run dev` - inicia o servidor de desenvolvimento
+- `npm run build` - gera a build de produção
+- `npm run test` - executa os testes automatizados
+- `npm run lint` - executa o lint no projeto
+
+## Estrutura de páginas
+
+- `/` - página inicial (login)
+- `/conta/:id` - visão principal da conta (rota protegida)
+- `/conta/:id/info` - informações da conta (rota protegida)

@@ -53,7 +53,7 @@ export default function Home() {
               <Box>
                 <Heading size="lg">Acesse sua conta</Heading>
                 <Text color="fg.muted" fontSize="sm" mt={2}>
-                  Demo: <strong>nath@dio.bank</strong> / senha <strong>123456</strong>
+                  Demo: <strong>lucas@dio.bank</strong> / senha <strong>123456</strong>
                 </Text>
               </Box>
               <form onSubmit={handleSubmit}>

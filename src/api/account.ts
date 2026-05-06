@@ -2,9 +2,9 @@ import type { AccountUser } from '../domain/session'
 
 const DEMO_ACCOUNT: AccountUser = {
   id: '1',
-  email: 'nath@dio.bank',
+  email: 'lucas@dio.bank',
   password: '123456',
-  name: 'Nathaly Souza',
+  name: 'Lucas Souza',
   balance: 2000,
 }
 
